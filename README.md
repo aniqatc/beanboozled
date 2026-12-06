@@ -21,30 +21,6 @@ A working replacement for the flimsy spinner on a BeanBoozled jelly bean box, wi
 - Players mode takes turns: after each spin, tap Tasty or Gross to record which bean the player got
 - Each player's card shows how many of the 10 flavors they've tried and what they got
 
-## Key concepts
-
-- **Turn state as data.** Every spin is saved as `{ playerId, flavorIndex, outcome }`, and the scoreboard, history and bean grids are all worked out from that one list. That keeps removing a player or starting a new game simple.
-- **Easing instead of physics.** The arrow picks its landing spot first, then eases out to it, so the result is fair and the slowdown still looks natural. Landing spots are nudged away from the lines between sections so there's never a tie.
-- **Escaping user input.** Player names go into HTML strings, so they're escaped first to keep a name like `<b>` from breaking the page.
-
-## Setup
-
-No API keys or accounts needed. The scripts are ES modules, so serve the folder with a local server rather than opening the file directly:
-
-```bash
-git clone https://github.com/aniqatc/beanboozled.git
-cd beanboozled
-python3 -m http.server 8000
-```
-
-Then open http://localhost:8000.
-
-## Changelog
-
-### December 2026
-
-- Initial release: spinner, players mode with tasty/gross tracking, and phone and desktop layouts
-
 ---
 
 Unofficial fan project. Not affiliated with Jelly Belly; BeanBoozled is their trademark.

@@ -1,0 +1,19 @@
+# BeanBoozled Spinner
+
+> A free web spinner for BeanBoozled jelly beans. It replaces the cardboard spinner from the box, picks one of 10 flavor pairs at random, and tracks which flavors each player has tried. Built by Aniqa (https://aniqa.dev). Unofficial fan project, not affiliated with Jelly Belly.
+
+The spinner uses the 10 pairs from the 7th edition box. Each pair is a good flavor and a gross look-alike that share the same bean: Pomegranate or Old Bandage, Top Banana or Wet Dog, Toasted Marshmallow or Stink Bug, Licorice or Burnt Rubber, Tutti-Fruitti or Stinky Socks, Juicy Pear or Booger, Strawberry Banana Smoothie or Dead Fish, Berry Blue or Toothpaste, Cappuccino or Liver & Onions, and Peach or Barf.
+
+## How it works
+
+- Tap the wheel or the Spin button. The arrow slows down over about five seconds and lands on a flavor pair.
+- Quick spin mode shows the last 10 results.
+- Players mode takes turns. Add names in turn order, and after each spin tap Tasty or Gross to record which bean the player got.
+- Each player's card shows how many of the 10 flavors they've tried and whether each was tasty or gross.
+- Games are saved in the browser on that device. No account, no sign-up and nothing sent to a server.
+
+## Links
+
+- [BeanBoozled Spinner](https://beanboozled.aniqa.dev/): the app
+- [Source code](https://github.com/aniqatc/beanboozled): HTML, CSS and vanilla JavaScript
+- [Aniqa](https://aniqa.dev): the developer's site

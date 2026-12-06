@@ -1,0 +1,14 @@
+{
+  "name": "BeanBoozled Spinner",
+  "short_name": "Spinner",
+  "description": "A working spinner for BeanBoozled jelly beans, with turn tracking for each player.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffd84a",
+  "theme_color": "#4a2378",
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "assets/icons/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

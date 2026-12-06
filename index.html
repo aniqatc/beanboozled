@@ -3,7 +3,78 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Flavor Spinner</title>
+
+    <!-- ============ Title, description + search ============ -->
+    <title>BeanBoozled Spinner: Spin, Take Turns and Track Flavors</title>
+    <meta
+      name="description"
+      content="A working spinner for BeanBoozled jelly beans. Spin the 10 flavor pairs, take turns with friends and track who got the tasty bean and who got the gross one."
+    />
+    <meta name="author" content="Aniqa" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://beanboozled.aniqa.dev/" />
+
+    <!-- ============ Icons, app manifest + browser colors ============ -->
+    <link rel="icon" href="favicon.ico" sizes="48x48" />
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+    <meta name="theme-color" content="#ffd84a" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#170b2b" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+
+    <!-- ============ Open Graph (Facebook, iMessage, Slack, LinkedIn, Discord) ============ -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="BeanBoozled Spinner" />
+    <meta property="og:url" content="https://beanboozled.aniqa.dev/" />
+    <meta property="og:title" content="BeanBoozled Spinner" />
+    <meta
+      property="og:description"
+      content="Spin, take turns and track who got Toothpaste instead of Berry Blue."
+    />
+    <meta property="og:image" content="https://beanboozled.aniqa.dev/assets/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="The BeanBoozled Spinner title next to a purple flavor wheel with ten tasty-or-gross jelly bean pairs"
+    />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- ============ X / Twitter card ============ -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:creator" content="@aniqatc" />
+    <meta name="twitter:title" content="BeanBoozled Spinner" />
+    <meta
+      name="twitter:description"
+      content="Spin, take turns and track who got Toothpaste instead of Berry Blue."
+    />
+    <meta name="twitter:image" content="https://beanboozled.aniqa.dev/assets/og-image.png" />
+    <meta
+      name="twitter:image:alt"
+      content="The BeanBoozled Spinner title next to a purple flavor wheel with ten tasty-or-gross jelly bean pairs"
+    />
+
+    <!-- ============ Structured data for search engines ============ -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "BeanBoozled Spinner",
+        "url": "https://beanboozled.aniqa.dev/",
+        "description": "A working spinner for BeanBoozled jelly beans with turn tracking for each player.",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "image": "https://beanboozled.aniqa.dev/assets/og-image.png",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "author": { "@type": "Person", "name": "Aniqa", "url": "https://aniqa.dev" }
+      }
+    </script>
+
+    <!-- ============ Fonts + styles ============ -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link

@@ -24,7 +24,7 @@ A working replacement for the flimsy spinner on a BeanBoozled jelly bean box, wi
 - **Quick spin mode**: spin and see your last 10 results.
 - **Players mode**: add names in turn order. After each spin, tap Tasty or Gross to record which bean the player got, and the turn passes to the next person.
 - **Scoreboard**: each player card shows how many of the 10 flavors they've tried, their tasty and gross counts, and a bean grid marking what they got.
-- **Game controls**: jump to someone's turn, remove a player, or start a new game that keeps the names. Clearing history and starting a new game need a second tap to confirm.
+- **Game controls**: jump to someone's turn, remove a player, or start a new game (from the Players heading) that keeps the names. Clearing history and starting a new game need a second tap to confirm.
 - **Sound and vibration**: a tick as the arrow passes each section, plus a short buzz on Android phones. Sound can be turned off.
 
 ## Design

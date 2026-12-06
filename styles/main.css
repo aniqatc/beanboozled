@@ -514,9 +514,6 @@ input:focus-visible,
   min-height: 44px;
   padding: 0;
 }
-.game-tools {
-  margin-top: 4px;
-}
 
 /* ============ Spin history ============ */
 .history {
@@ -570,4 +567,15 @@ input:focus-visible,
 }
 .site-footer a:hover {
   color: var(--heading);
+}
+.site-footer .credit {
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  .site-footer .separator {
+    display: none;
+  }
+  .site-footer .credit {
+    display: block;
+  }
 }

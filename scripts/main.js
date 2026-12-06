@@ -357,7 +357,7 @@ function confirmingButton(button, idleText, action) {
   });
 }
 
-confirmingButton(byId("newGameButton"), "New game (keep players)", () => {
+confirmingButton(byId("newGameButton"), "New game", () => {
   appState.gameSpins = [];
   appState.currentPlayerIndex = 0;
   appState.awaitingOutcome = false;

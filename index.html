@@ -74,7 +74,16 @@
 
           <!-- ============ Players: add names + scoreboard ============ -->
           <section class="panel players-section" id="playersSection" hidden>
-            <div class="panel-head"><h2 class="panel-title">Players</h2></div>
+            <div class="panel-head">
+              <h2 class="panel-title">Players</h2>
+              <button
+                class="text-button"
+                id="newGameButton"
+                title="Clears everyone's spins but keeps the names"
+              >
+                New game
+              </button>
+            </div>
             <form class="add-player-form" id="addPlayerForm">
               <input
                 id="playerNameInput"
@@ -87,9 +96,6 @@
               <button type="submit">Add</button>
             </form>
             <div class="player-cards" id="playerCards"></div>
-            <div class="game-tools">
-              <button class="text-button" id="newGameButton">New game (keep players)</button>
-            </div>
           </section>
 
           <!-- ============ Spin history ============ -->
@@ -107,7 +113,10 @@
 
       <!-- ============ Footer ============ -->
       <footer class="site-footer">
-        <p>Built by <a href="https://aniqa.dev">Aniqa</a> · An unofficial fan-made spinner, not affiliated with Jelly Belly.</p>
+        <p>
+          An unofficial fan-made spinner, not affiliated with Jelly Belly<span class="separator"> · </span
+          ><span class="credit">Built by <a href="https://aniqa.dev">Aniqa</a></span>
+        </p>
       </footer>
     </div>
     <!-- /page -->

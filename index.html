@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flavor Spinner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <!-- ============ Page shell + header ============ -->
+    <div class="page">
+      <header class="top-bar">
+        <div class="brand">
+          <svg viewBox="-20 -16 40 32" aria-hidden="true">
+            <path
+              d="M-15 -4 C-15 -13 -4 -12 1 -8 C6 -5 15 -11 16 -1 C17 9 7 11 0 10 C-9 10 -15 6 -15 -4Z"
+              fill="#e3263b"
+              stroke="#2c1150"
+              stroke-width="2"
+            />
+            <ellipse cx="-6" cy="-6" rx="5" ry="2.2" fill="#fff" opacity=".6" transform="rotate(-15 -6 -6)" />
+          </svg>
+          <h1>Flavor Spinner</h1>
+        </div>
+        <button class="sound-toggle" id="soundToggle" aria-pressed="true">Sound on</button>
+      </header>
+
+      <!-- ============ Two-column layout (stacks on phones) ============ -->
+      <div class="layout">
+        <!-- ============ Wheel card ============ -->
+        <div class="wheel-column">
+          <section class="spinner-card">
+            <div class="wheel-stage" id="wheelStage" role="button" tabindex="0" aria-label="Spin the arrow">
+              <svg id="wheelSvg" viewBox="0 0 440 440" aria-hidden="true"></svg>
+              <svg class="arrow-layer" id="arrowSvg" viewBox="0 0 440 440" aria-hidden="true">
+                <!-- Arrow drawn pointing straight up; the whole layer rotates -->
+                <g fill="#141414" stroke="#000" stroke-width="1.5" stroke-linejoin="round">
+                  <rect x="213" y="62" width="14" height="300" rx="5" />
+                  <path d="M220 14 L252 70 L232 64 L232 76 L208 76 L208 64 L188 70 Z" />
+                  <path d="M213 340 L196 372 L196 410 L213 386 Z M227 340 L244 372 L244 410 L227 386 Z" />
+                  <circle cx="220" cy="220" r="26" />
+                </g>
+                <circle cx="220" cy="220" r="10" fill="#ffd84a" />
+              </svg>
+            </div>
+            <p class="wheel-hint">Tap the wheel to spin</p>
+          </section>
+        </div>
+
+        <div class="play-column">
+          <!-- ============ Play panel: mode, turn, spin, result ============ -->
+          <section class="panel play-panel">
+            <div class="mode-switch" role="group" aria-label="Mode">
+              <button id="quickModeButton" aria-pressed="true">Quick spin</button>
+              <button id="playersModeButton" aria-pressed="false">Players</button>
+            </div>
+            <p class="turn-banner" id="turnBanner" hidden></p>
+            <button class="spin-button" id="spinButton">Spin!</button>
+            <div class="result-card" id="resultCard" aria-live="polite">
+              <div class="result-main">
+                <div class="result-text">
+                  <p class="result-good">Tap the wheel or hit Spin</p>
+                  <p class="result-bad">Dare to taste?</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ============ Players: add names + scoreboard ============ -->
+          <section class="panel players-section" id="playersSection" hidden>
+            <div class="panel-head"><h2 class="panel-title">Players</h2></div>
+            <form class="add-player-form" id="addPlayerForm">
+              <input
+                id="playerNameInput"
+                type="text"
+                maxlength="24"
+                placeholder="Add a name"
+                aria-label="Player name"
+                autocomplete="off"
+              />
+              <button type="submit">Add</button>
+            </form>
+            <div class="player-cards" id="playerCards"></div>
+            <div class="game-tools">
+              <button class="text-button" id="newGameButton">New game (keep players)</button>
+            </div>
+          </section>
+
+          <!-- ============ Spin history ============ -->
+          <section class="panel history">
+            <div class="panel-head">
+              <h2 class="panel-title" id="historyTitle">Recent spins</h2>
+              <button class="text-button" id="clearHistory">Clear history</button>
+            </div>
+            <ol id="historyList"></ol>
+          </section>
+        </div>
+        <!-- /play-column -->
+      </div>
+      <!-- /layout -->
+
+      <!-- ============ Footer ============ -->
+      <footer class="site-footer">
+        <p>Built by <a href="https://aniqa.dev">Aniqa</a> · An unofficial fan-made spinner, not affiliated with Jelly Belly.</p>
+      </footer>
+    </div>
+    <!-- /page -->
+
+    <script type="module" src="scripts/main.js"></script>
+  </body>
+</html>
